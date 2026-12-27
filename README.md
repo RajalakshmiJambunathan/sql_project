@@ -1,0 +1,2 @@
+# sql_project
+SQL PRACTICE AND DATABASE PROJECT
